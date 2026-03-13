@@ -23,7 +23,7 @@ Develop a digital pet care management solution that enables pet owners to track,
 
 ## Use Cases & Functional Requirements
 * UC1. Create and manage pet profiles
-    * [FR1.](https://github.com/lastnightangel44/CS690-FinalProject/issues/1) The system shall allow users to create a pet profile by entering details such as pet name, species, breed, age, gender, birthday, and weight.
+    * [FR1.](https://github.com/lastnightangel44/CS690-FinalProject/issues/1) The system shall allow users to create a pet profile by entering details such as pet name, species, breed, age, gender, and weight.
     * [FR2.](https://github.com/lastnightangel44/CS690-FinalProject/issues/2) The system shall allow users to edit or update existing pet profile information at any time.
 
 * UC2. Create and manage pet appointments
