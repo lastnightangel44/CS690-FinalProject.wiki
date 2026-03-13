@@ -26,19 +26,19 @@ Develop a digital pet care management solution that enables pet owners to track,
     * [FR1.](https://github.com/lastnightangel44/CS690-FinalProject/issues/1) The system shall allow users to create a pet profile by entering details such as pet name, species, breed, age, gender, birthday, and weight.
     * [FR2.](https://github.com/lastnightangel44/CS690-FinalProject/issues/2) The system shall allow users to edit or update existing pet profile information at any time.
 
-* UC2. Track pet appointments and receive reminders
+* UC2. Create and manage pet appointments
     * [FR3.](https://github.com/lastnightangel44/CS690-FinalProject/issues/3) The system shall allow users to track pet appointments by entering appointment type, date, time, and location.
     * [FR4.](https://github.com/lastnightangel44/CS690-FinalProject/issues/4) The system shall generate reminders and notifications prior to the scheduled appointment time.
 
-* UC3. Track vaccinations and receive reminders
+* UC3. Create and manage vaccinations
     * [FR5.](https://github.com/lastnightangel44/CS690-FinalProject/issues/5) The system shall allow users to record vaccination details including vaccine name, date administered, and next due date.
     * [FR6.](https://github.com/lastnightangel44/CS690-FinalProject/issues/6) The system shall notify users when a vaccination due date is approaching or overdue.
 
-* UC4. Track pet supplies and receive refill reminders
+* UC4. Create and manage pet supplies
     * [FR7.](https://github.com/lastnightangel44/CS690-FinalProject/issues/7) The system shall allow users to add and track pet supplies, including item name and estimated usage duration.
     * [FR8.](https://github.com/lastnightangel44/CS690-FinalProject/issues/8) The system shall notify users when a supply item is expected to run low or needs restocking.
 
-* UC5. Track medication/treatment and receive reminders
+* UC5. Create and manage medication/treatments
     * [FR9.](https://github.com/lastnightangel44/CS690-FinalProject/issues/9) The system shall allow users to set recurring medication or treatment schedules for each pet.
     * [FR10.](https://github.com/lastnightangel44/CS690-FinalProject/issues/10) The system shall send reminders to users when it is time to administer the scheduled medication or treatment.
 
