@@ -4,13 +4,13 @@ Welcome to the CS690-FinalProject wiki!
 Develop a digital pet care management solution that enables pet owners to track, remind and record and manage all aspects of pet care in one place. 
 
 # # Use Cases
-* * UC1. Create and manager pet profiles
-* * * * FR1. The system shall allow users to create a pet profile by entering details such as pet name, species, breed, age, gender, birthday, and weight.
-* * * * FR2. The system shall allow users to edit or update existing pet profile information at any time.
+*  UC1. Create and manager pet profiles
+* * FR1. The system shall allow users to create a pet profile by entering details such as pet name, species, breed, age, gender, birthday, and weight.
+* * FR2. The system shall allow users to edit or update existing pet profile information at any time.
 
-* * UC2. Track pet appointments
-* * * * FR3. The system shall allow users to track pet appointments by entering appointment type, date, time, and location.
-* * * * FR4. The system shall generate reminders and notifications prior to the scheduled appointment time.
+* UC2. Track pet appointments
+FR3. The system shall allow users to track pet appointments by entering appointment type, date, time, and location.
+FR4. The system shall generate reminders and notifications prior to the scheduled appointment time.
 
 * * UC3. Track vaccinations
 * * * * FR5. The system shall allow users to record vaccination details including vaccine name, date administered, and next due date.
