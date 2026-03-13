@@ -43,7 +43,7 @@ Develop a digital pet care management solution that enables pet owners to track,
     * [FR10.](https://github.com/lastnightangel44/CS690-FinalProject/issues/10) The system shall send reminders to users when it is time to administer the scheduled medication or treatment.
 
 ## Non-Functional Requirements
-* NFR1. The system shall provide a simple and intuitive user interface.
+* [NFR1.](https://github.com/lastnightangel44/CS690-FinalProject/issues/11) The system shall provide a simple and intuitive user interface.
     * Justification: 
         * Users need to be able to start use the system with out any training and limited instructions. 
         * An easy to use interface also encourages regular use, eliminates user errors, and saves the user time.
@@ -82,4 +82,4 @@ See initial sketches here: [Prototypes](https://github.com/lastnightangel44/CS69
 ### Non-Functional Requirements
 | Requirement ID | Requirement | Priority | Justification |
 | --- | --- | --- | --- |
-| NFR1 | The system shall provide a simple and intuitive user interface. | HIGH | If the system is not easy to use, the users will not use it. |
+| [NFR1](https://github.com/lastnightangel44/CS690-FinalProject/issues/11) | The system shall provide a simple and intuitive user interface. | HIGH | If the system is not easy to use, the users will not use it. |
