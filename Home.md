@@ -5,8 +5,8 @@ Develop a digital pet care management solution that enables pet owners to track,
 
 # # Use Cases
 *  UC1. Create and manager pet profiles
-* * FR1. The system shall allow users to create a pet profile by entering details such as pet name, species, breed, age, gender, birthday, and weight.
-* * FR2. The system shall allow users to edit or update existing pet profile information at any time.
+ * FR1. The system shall allow users to create a pet profile by entering details such as pet name, species, breed, age, gender, birthday, and weight.
+ * FR2. The system shall allow users to edit or update existing pet profile information at any time.
 
 * UC2. Track pet appointments
 FR3. The system shall allow users to track pet appointments by entering appointment type, date, time, and location.
