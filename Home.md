@@ -53,6 +53,7 @@ Develop a digital pet care management solution that enables pet owners to track,
 * The digital solution will use the latest dotnet version.
 
 ## Prototype
+See initial sketches here: [Prototypes](https://github.com/lastnightangel44/CS690-FinalProject/wiki/Prototypes)
 
 ## Prioritization
 ### Use Cases
