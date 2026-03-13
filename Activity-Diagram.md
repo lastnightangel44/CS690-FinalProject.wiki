@@ -11,3 +11,4 @@
 <img width="490" height="770" alt="image" src="https://github.com/user-attachments/assets/24207e0c-946d-4e15-99d1-8ecc01e66d71" />
 
 ## UC5. Create and manage pet medication
+<img width="552" height="763" alt="image" src="https://github.com/user-attachments/assets/b8e8c30e-206b-4d3b-8d9c-9910eaa29f50" />
