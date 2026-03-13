@@ -1,10 +1,10 @@
 Welcome to the CS690-FinalProject wiki!
 
-# # Business Requirement
+## Business Requirement
 Develop a digital pet care management solution that enables pet owners to track, remind and record and manage all aspects of pet care in one place. 
 
-# # Use Cases
-*  UC1. Create and manager pet profiles
+##Use Cases
+UC1. Create and manager pet profiles
 *      FR1. The system shall allow users to create a pet profile by entering details such as pet name, species, breed, age, gender, birthday, and weight.
  * FR2. The system shall allow users to edit or update existing pet profile information at any time.
 
