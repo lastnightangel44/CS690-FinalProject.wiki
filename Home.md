@@ -30,7 +30,7 @@ Develop a digital pet care management solution that enables pet owners to track,
     * [FR3.](https://github.com/lastnightangel44/CS690-FinalProject/issues/3) The system shall allow users to track pet appointments by entering appointment type, date, time, and location.
     * [FR4.](https://github.com/lastnightangel44/CS690-FinalProject/issues/4) The system shall generate reminders and notifications prior to the scheduled appointment time.
 
-* UC3. Create and manage vaccinations
+* UC3. Create and manage pet vaccinations
     * [FR5.](https://github.com/lastnightangel44/CS690-FinalProject/issues/5) The system shall allow users to record vaccination details including vaccine name, date administered, and next due date.
     * [FR6.](https://github.com/lastnightangel44/CS690-FinalProject/issues/6) The system shall notify users when a vaccination due date is approaching or overdue.
 
@@ -38,7 +38,7 @@ Develop a digital pet care management solution that enables pet owners to track,
     * [FR7.](https://github.com/lastnightangel44/CS690-FinalProject/issues/7) The system shall allow users to add and track pet supplies, including item name and estimated usage duration.
     * [FR8.](https://github.com/lastnightangel44/CS690-FinalProject/issues/8) The system shall notify users when a supply item is expected to run low or needs restocking.
 
-* UC5. Create and manage medication/treatments
+* UC5. Create and manage pet medication/treatments
     * [FR9.](https://github.com/lastnightangel44/CS690-FinalProject/issues/9) The system shall allow users to set recurring medication or treatment schedules for each pet.
     * [FR10.](https://github.com/lastnightangel44/CS690-FinalProject/issues/10) The system shall send reminders to users when it is time to administer the scheduled medication or treatment.
 
