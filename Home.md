@@ -42,7 +42,7 @@ Develop a digital pet care management solution that enables pet owners to track,
     * [FR9.](https://github.com/lastnightangel44/CS690-FinalProject/issues/9) The system shall allow users to set recurring medication or treatment schedules for each pet.
     * [FR10.](https://github.com/lastnightangel44/CS690-FinalProject/issues/10) The system shall send reminders to users when it is time to administer the scheduled medication or treatment.
 
-## Non-Functional Requirements
+# Non-Functional Requirements
 * NFR1. The system shall provide a simple and intuitive user interface.
     * Justification: 
         * Users need to be able to start use the system with out any training and limited instructions. 
