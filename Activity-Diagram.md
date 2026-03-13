@@ -8,5 +8,6 @@
 <img width="535" height="772" alt="image" src="https://github.com/user-attachments/assets/5c9d3d10-48a9-4a7d-8bd3-d2676dafa8b7" />
 
 ## UC4. Create and manage pet supplies
+<img width="490" height="770" alt="image" src="https://github.com/user-attachments/assets/24207e0c-946d-4e15-99d1-8ecc01e66d71" />
 
 ## UC5. Create and manage pet medication
