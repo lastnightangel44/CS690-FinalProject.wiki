@@ -2,8 +2,7 @@
 
 
 * Console UI Layer
-  * Handles all user interactions
-  * Handle all input and output
+  * Handles all user interactions (I/O's)
 * Service Layer
   * Handles all business logic
 * Data Access Layer
