@@ -3,19 +3,19 @@ Welcome to the CS690-FinalProject wiki!
 ## Scenario
 **A Day in the Life of Clara**
 
-<ins>Morning</ins>
+<ins>Morning</ins><br>
 Clara pours food into her cat’s bowl and realizes it’s running low. “Didn’t I just buy this a couple of weeks ago?” she wonders. She tries to recall the last time she went to the pet store but can’t remember.
 
-<ins>Late Morning</ins>
+<ins>Late Morning</ins><br>
 While brushing her dog, Max, Clara notices he’s due for a grooming appointment soon. She checks her calendar but realizes she forgot to schedule it. “I need a way to track these appointments better,” she thinks
 
-<ins>Lunch</ins>
+<ins>Lunch</ins><br>
 During lunch, Clara chats with her friend Sarah, who mentions her dog’s recent vet visit. “How do you keep track of Max’s vaccinations?” Sarah asks. Clara admits she struggles to remember which shots he’s had and when the next ones are due.
 
-<ins>Afternoon</ins>
+<ins>Afternoon</ins><br>
 Later, Clara gets a reminder from her phone to give her cat her monthly flea treatment. She scrambles to find the medication in her pantry. “If I had an organized system for all of this, it would save so much stress,” she mutters.
 
-<ins>Evening</ins>
+<ins>Evening</ins><br>
 At the end of the day, Clara reflects on how much she loves her pets but feels overwhelmed by the details of their care. “If I could track their appointments, supplies, and medical records, I’d feel so much more in control,” she resolves.
 
 ## Business Requirement
