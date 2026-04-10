@@ -50,6 +50,12 @@ After selecting a user, the dashboard is displayed. It gives you a summary of th
 
 ## Managing Pets
 From the main menu, enter 1.
+| Option  | Description  |
+| -------- | -------- |
+| Add Pets  | Register a new pet under your profile  |
+| List Pets  | View all your pets with species and age  |
+| Edit Pets | Update any field on an existing pet  |
+| Delete Pet  | Permanently remove a pet record  |
 
 ### Adding a Pet
 Enter 1 to add a pet. Fill in the following details when prompted:
@@ -60,20 +66,50 @@ Enter 1 to add a pet. Fill in the following details when prompted:
 | Breed  | Specific breed (e.g., Labrador, Persian)   |
 | Age  | Age in whole years   |
 
-### Viewing Your Pets
+### Listing Your Pets
 Enter 2 to see all pets registered to you. Each entry shows the pets name, species, and age. Press any key to return to the Main Menu.
 
-## Scheduling Appointments
-From the Main Menu, enter 2. You will first be asked to choose which of your pets the appointment is for. Then enter the following details:
+### Editing a Pet
+Enter 3 to edit a pet, then select the pet you wish to edit from the numbered list, then update each field. Press Enter on any field to keep its current value - only fields you type in will be changed.
+
+### Deleting a Pet
+Enter 4, the select the pet you wish to delete from the numbered list. Note that any appointments or vaccinations linked to the deleted pet will remain.
+
+## Managing Appointments
+From the Main Menu, enter 2. 
+| Option  | Description  |
+| -------- | -------- |
+| Schedule Appointment  | Book a new appointment for a pet  |
+| View All Appointments  | List every appointment across all pets  |
+| Edit Appointment  | Change the type, date, or location of an appointment  |
+| Delete Appointment  | Remove a scheduled appointment  |
+
+### Schedule an Appointment
+You will first be asked to choose which of your pets the appointment is for. Then enter the following details:
 | Field | Description |
 | -------- | -------- |
 | Appointment Type  | The kind of visit — e.g., Vet or Grooming  |
 | Date  | The appointment date in yyyy-mm-dd format (e.g., 2025-09-15)   |
-
 Once saved, the appointment will appear on your dashboard under Upcoming Appointments as long as the date has not passed.
 
-## Tracking Supplies
+### Viewing Your Appointments
+Enter 2 to see all appointments across all pets registered to you. Press any key to return to the Main Menu.
+
+### Editing an Appointment
+Enter 3 to edit an appointment, then select the appointment you wish to edit from the numbered list, then update each field. Press Enter on any field to keep its current value - only fields you type in will be changed.
+
+### Deleting a Pet
+Enter 4, the select the appointment you wish to delete from the numbered list.
+
+## Managing Supplies
 From the Main Menu, enter 3.
+| Option  | Description  |
+| -------- | -------- |
+| Add Supply  | Record a new supply item and how long it lasts  |
+| View All Supplies  | See every supply with days remaining |
+| View Low Supplies  | Show only items with 7 or fewer days left  |
+| Edit Supply  | Rename an item, change its duration, or reset its purchase date  |
+| Delete Supply  | Remove a supply record  |
 
 ### Adding a Supply
 Enter 1, then enter the following details:
@@ -83,13 +119,29 @@ Enter 1, then enter the following details:
 | Duration (days)  | How many days the supply is expected to last   |
 The purchase date is recorded automatically as today
 
-### Viewing Supplies
+### Viewing All Supplies
 Enter 2 to view supplies. The number of days left is shown next to each item. Supplies that have expired will have a negative number
+
+### Viewing Low Supplies
+Enter 3 to view low supplies. Tis will show the supplies that will not last a week. Supplies that have expired will have a negative number
+
+### Editing a Supply
+Enter 4 to edit a supply, then select the supply you wish to edit from the numbered list, then update each field. Press Enter on any field to keep its current value - only fields you type in will be changed.
+
+### Deleting a Pet
+Enter 5, the select the appointment you wish to delete from the numbered list.
 
 ## Managing Vaccinations
 From the Main Menu, enter 4.
+| Option  | Description  |
+| -------- | -------- |
+| Add Vaccination  | Record a vaccine given to a pet  |
+| View All Vaccinations  | List every vaccination across all pets |
+| View Due Vaccinations  | Show only overdue or due-today vaccines  |
+| Edit Vaccination  | Update the vaccine name or next due date  |
+| Delete Vaccination  | Remove a Vaccination  record  |
 
-### Recording a Vaccination
+### Adding a Vaccination
 Enter 1, select the pet, then enter the following details:
 | Field | Description |
 | -------- | -------- |
@@ -99,6 +151,24 @@ The date the vaccine was given is recorded automatically as today.
 
 ### Viewing Vaccinations
 Enter 2 to view all vaccinations.
+
+### Viewing Vaccinations
+Enter 3 to view all due or over due vaccinations.
+
+### Editing a Vaccination
+Enter 4 to edit a vaccination, then select the vaccination you wish to edit from the numbered list, then update each field. Press Enter on any field to keep its current value - only fields you type in will be changed.
+
+### Deleting a Vaccination
+Enter 5, the select the vaccination you wish to delete from the numbered list.
+
+## Managing Users
+From the Main Menu, enter 4.
+| Option  | Description  |
+| -------- | -------- |
+| List Users  | Show all registered user profiles  |
+| Edit Current User Name | Rename the currently logged-in profile |
+| Delete a User  | Remove another user profile (cannot delete yourself)  |
+You cannot delete the user profile you are currently logged in as. Switch to a different user first if you need to remove your current profile.
 
 ## Exiting the Application
 From the Main Menu, enter 0. All data is saved automatically
@@ -114,11 +184,7 @@ The application stores all data in plain text files in the same folder as the ex
 | vaccinations.txt  | Vaccination History and due dates   |
 Do not edit these files manually. This may cause the application to behave unexpectedly.
 
-
-
 ## Future Features
-* Data Management
-  * edit and delete records of all types
 * Appointments
   * Configurable advance notice
 * Supplies
