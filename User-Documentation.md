@@ -41,18 +41,19 @@ After selecting a user, the dashboard is displayed. It gives you a summary of th
 ## Main Menu
 | Option  | Description  |
 | -------- | -------- |
-| Manage Pets  |  |
-| Manage Pets  |  |
-| Manage Pets  |  |
-| Manage Pets  |  |
-| Manage Pets  |  |
+| Manage Pets  | Add, view, edit, or delete pets  |
+| Manage Appointments  | Schedule, view, edit, or delete appointments  |
+| Manage Supplies  | Add, view, edit, or delete supply items  |
+| Manage Vaccinations  | Record, view, edit, or delete vaccinations  |
+| Manage Users  | View, rename, or delete user profiles  |
+| Exit  | Exit the application  |
 
 ## Managing Pets
 From the main menu, enter 1.
 
 ### Adding a Pet
 Enter 1 to add a pet. Fill in the following details when prompted:
-| Field | Description |
+| Field  | Description  |
 | -------- | -------- |
 | Pet Name  | Your pet's name (e.g., Marci)  |
 | Species  | Type of animal (e.g., Dog, Cat, Rabbit)   |
