@@ -6,24 +6,42 @@ All data is persisted to local plain-text files using a pipe-delimited format.
 # Repository Structure
 ```
 PetCareManagementSystem/
-├── Models/
-│   ├── Appointment.cs
-│   ├── Pet.cs
-│   ├── Supply.cs
-│   ├── User.cs
-│   └── Vaccination.cs
-├── Data/
-│   ├── FilePaths.cs
-│   └── FileStorageService.cs
-├── Services/
-│   ├── AppointmentService.cs
-│   ├── PetService.cs
-│   ├── SupplyService.cs
-│   ├── UserService.cs
-│   └── VaccinationService.cs
-├── UI/
-│   └── ConsoleMenu.cs
-└── Program.cs
+├── PetCareManagementSystem.sln
+│
+├── PetCareManagementSystem/
+│   ├── PetCareManagementSystem.csproj
+│   ├── Program.cs
+│   │
+│   ├── Models/
+│   │   ├── Appointment.cs
+│   │   ├── Pet.cs
+│   │   ├── Supply.cs
+│   │   ├── User.cs
+│   │   └── Vaccination.cs
+│   │
+│   ├── Data/
+│   │   ├── FilePaths.cs
+│   │   ├── FileStorageService.cs
+│   │   └── Store/              ← runtime data files live here
+│   │       ├── users.txt
+│   │       ├── pets.txt
+│   │       ├── appointments.txt
+│   │       ├── supplies.txt
+│   │       └── vaccinations.txt
+│   │
+│   ├── Services/
+│   │   ├── AppointmentService.cs
+│   │   ├── PetService.cs
+│   │   ├── SupplyService.cs
+│   │   ├── UserService.cs
+│   │   └── VaccinationService.cs
+│   │
+│   └── UI/
+│       └── ConsoleMenu.cs
+│
+└── PetCareManagementSystem.Tests/
+    ├── PetCareManagementSystem.Tests.csproj
+    └── PetCareManagementSystem.Tests.cs
 ```
 
 # Architecture
@@ -44,7 +62,7 @@ Every user action follows the same path:
 4.  FileStorageService reads from or writes to the appropriate .txt file.
 
 # Models
-## Apointment
+## Appointment
 | Property | Type & Notes |
 | -------- | -------- |
 | PetID  | string — foreign key to Pet.Id   |
@@ -119,5 +137,8 @@ dotnet run
 ```
 
 ## Running Test
-In progress. There are no unit tests currently.
+```
+# From the solution root
+dotnet test
+```
 
