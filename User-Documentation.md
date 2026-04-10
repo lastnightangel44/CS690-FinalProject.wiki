@@ -2,24 +2,7 @@
 
 A console-based C# .NET application designed to help pet owners manage the day to day care of their pets, such as appointments, vaccinations and supplies.
 
-## Features 
-* User Management
-  * Create a new user
-  * Select a new user
-* Pet Management
-  * Add pets
-  * Views all pets for a user
-* Appointment Tracking
-  * Schedule grooming or vet appointments
-  * View upcoming appointments
-* Vaccination Tracking
-  * Record vaccinations
-  * View upcoming or overdue vaccinations
-* Supply Tracking
-  * Add supplies
-  * View all or low supplies
-* Dashboard
-  * View all pet information for a user in one place
+Version 2.0 adds full edit and delete support.
 
 ## Running the Application 
 1. Clone the Repository:
@@ -54,6 +37,15 @@ After selecting a user, the dashboard is displayed. It gives you a summary of th
 * Upcoming appointments - any scheduled grooming or vet visits in the future
 * Low supplies - supply items with 3 or fewer days remaing
 * Vaccinations Due - vaccinations whos due date has passed or is today
+
+## Main Menu
+| Option  | Description  |
+| -------- | -------- |
+| Manage Pets  |  |
+| Manage Pets  |  |
+| Manage Pets  |  |
+| Manage Pets  |  |
+| Manage Pets  |  |
 
 ## Managing Pets
 From the main menu, enter 1.
