@@ -25,7 +25,7 @@ git clone https://github.com/lastnightangel44/CS690-FinalProject.git
 ```
 2.  Navigate to project folder
 ```
-cd PetCareManagementSystem
+cd CS690-FinalProject/PetCareManagementSystem/PetCareManagement
 ```
 3.  Restore Dependencies
 ```
