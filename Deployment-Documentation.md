@@ -41,9 +41,7 @@ dotnet run
 ```
 
 ## Run from executable (Windows Machines Only)
-1.  Download zip from:
-> https://github.com/lastnightangel44/CS690-FinalProject/releases/tag/v1.0.0
-
+1.  Download zip from: https://github.com/lastnightangel44/CS690-FinalProject/releases/tag/v1.0.0
 2.  Extract CS690-FinalProject-1.0.0.zip
 3.  Navigate CS690-FinalProject-1.0.0/PetCareManagementSystem
 4.  Extract PCMS_executable.zip
