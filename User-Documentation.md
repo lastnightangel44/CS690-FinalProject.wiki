@@ -34,40 +34,106 @@ A console-based C# .NET application designed to help pet owners manage the day t
 
 &emsp; > dotnet run
 
-## How to use
-Step 1. Create or Select a User
+## Getting Started
+### Creating Your First User Profile
+Every time you run the application you will be greeted by the startup screen:
+```
+==== Pet Care System ====
+1 Select User
+2 Create User
+0 Exit
+```
+Enter 2 to create a new profile. Enter your name when prompted. Your profile will be saved automatically and will appear in the Select User list during future application launches.
 
-&emsp; 1 Select User
+### Selecting a User
+If you have already created a user profile, enter 1 at the startup screen. A numbered list of all register users will appear. Enter the number by your name and press enter.
 
-&emsp; 2 Create User
+## The Dashboard
+After selecting a user, the dashboard is displayed. It gives you a summary of the 4 areas:
+* Pets - all registered pets under your profile
+* Upcoming appointments - any scheduled grooming or vet visits in the future
+* Low supplies - supply items with 3 or fewer days remaing
+* Vaccinations Due - vaccinations whos due date has passed or is today
 
-* if no user exits, you will be prompted to create one
+## Managing Pets
+From the main menu, enter 1.
 
-Step 2. View Dashboard
+### Adding a Pet
+Enter 1 to add a pet. Fill in the following details when prompted:
+| Field | Description |
+| -------- | -------- |
+| Pet Name  | Your pet's name (e.g., Marci)  |
+| Species  | Type of animal (e.g., Dog, Cat, Rabbit)   |
+| Breed  | Specific breed (e.g., Labrador, Persian)   |
+| Age  | Age in whole years   |
 
-&emsp; The dashboard should show your pets, upcoming appointments, low supplies, and any overdue vaccinations.
+### Viewing Your Pets
+Enter 2 to see all pets registered to you. Each entry shows the pets name, species, and age. Press any key to return to the Main Menu.
 
-Step 3.  Main Menu
+## Scheduling Appointments
+From the Main Menu, enter 2. You will first be asked to choose which of your pets the appointment is for. Then enter the following details:
+| Field | Description |
+| -------- | -------- |
+| Appointment Type  | The kind of visit — e.g., Vet or Grooming  |
+| Date  | The appointment date in yyyy-mm-dd format (e.g., 2025-09-15)   |
 
-&emsp; 1 Manage Pets
+Once saved, the appointment will appear on your dashboard under Upcoming Appointments as long as the date has not passed.
 
-&emsp; &emsp; Add new pets or view existing ones
+## Tracking Supplies
+From the Main Menu, enter 3.
 
-&emsp; 2 Schedule Appointments
+### Adding a Supply
+Enter 1, then enter the following details:
+| Field | Description |
+| -------- | -------- |
+| Supply Name  | What the item is (e.g., Dog Food, Flea Treatment)  |
+| Duration (days)  | How many days the supply is expected to last   |
+The purchase date is recorded automatically as today
 
-&emsp;&emsp; Enter appointments here
+### Viewing Supplies
+Enter 2 to view supplies. The number of days left is shown next to each item. Supplies that have expired will have a negative number
 
-&emsp; 3 Track Supplies
+## Managing Vaccinations
+From the Main Menu, enter 4.
 
-&emsp;&emsp; Add supplies here
+### Recording a Vaccination
+Enter 1, select the pet, then enter the following details:
+| Field | Description |
+| -------- | -------- |
+| Vaccine Name  | The name of the vaccine (e.g., Rabies, Bordetella)  |
+| Next Due Date  | When the next dose is needed, in yyyy-mm-dd format   |
+The date the vaccine was given is recorded automatically as today.
 
-&emsp; 4 Vaccinations
+### Viewing Vaccinations
+Enter 2 to view all vaccinations.
 
-&emsp;&emsp; Record vaccinations here
+## Exiting the Application
+From the Main Menu, enter 0. All data is saved automatically
 
-&emsp; 0 Exit
+## Data Storage
+The application stores all data in plain text files in the same folder as the executable:
+| Field | Description |
+| -------- | -------- |
+| users.txt  | User profiles  |
+| pets.txt  | Pet records   |
+| appointments.txt  | Scheduled Appointments  |
+| supplies.txt | Supply items and durations   |
+| vaccinations.txt  | Vaccination History and due dates   |
+Do not edit these files manually. This may cause the application to behave unexpectedly.
+
+
 
 ## Future Features
-* Add edit/delete features
+* Data Management
+  * edit and delete records of all types
+* Appointments
+  * Configurable advance notice
+* Supplies
+  * Configurable low-supply threshold
+  * View supplies by pet
+* Security
+  * Pin or Password per user profile
 * GUI improvements
-* JSON storage
+  * Spectre.Console integration
+* Storage
+  * JSON
