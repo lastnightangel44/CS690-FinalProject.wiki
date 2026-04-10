@@ -1,8 +1,8 @@
-# 🐾 Pet Care Management System 🐾
+# Pet Care Management System 
 
 A console-based C# .NET application designed to help pet owners manage the day to day care of their pets, such as appointments, vaccinations and supplies.
 
-## ✨ Features ✨
+## Features 
 * User Management
   * Create a new user
   * Select a new user
@@ -21,7 +21,7 @@ A console-based C# .NET application designed to help pet owners manage the day t
 * Dashboard
   * View all pet information for a user in one place
 
-## 🏗️ Running the Application 🏗️
+## Running the Application 
 1. Clone the Repository:
 
 &emsp; > git clone https://github.com/lastnightangel44/CS690-FinalProject.git
@@ -67,7 +67,7 @@ Step 3.  Main Menu
 
 &emsp; 0 Exit
 
-## 🚀 Future Features 🚀
+## Future Features
 * Add edit/delete features
 * GUI improvements
 * JSON storage
