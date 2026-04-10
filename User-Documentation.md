@@ -34,7 +34,7 @@ A console-based C# .NET application designed to help pet owners manage the day t
 
 &emsp; > dotnet run
 
-## 💻 How to use 💻
+## How to use
 Step 1. Create or Select a User
 
 &emsp; 1 Select User
