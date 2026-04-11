@@ -39,7 +39,7 @@ Develop a digital pet care management solution that enables pet owners to track,
     * [FR8.](https://github.com/lastnightangel44/CS690-FinalProject/issues/8) The system shall notify users when a supply item is expected to run low or needs restocking.
 
 * UC5. Create and manage pet medication/treatments
-    * [FR9.](https://github.com/lastnightangel44/CS690-FinalProject/issues/9) The system shall allow users to create medication schedules for each pet.
+    * [FR9.](https://github.com/lastnightangel44/CS690-FinalProject/issues/12) The system shall allow users to create medication schedules for each pet.
     * [FR10.](https://github.com/lastnightangel44/CS690-FinalProject/issues/10) The system shall send reminders to users when it is time to administer the scheduled medication or treatment.
 
 ## Non-Functional Requirements
@@ -76,7 +76,7 @@ See initial sketches here: [Prototypes](https://github.com/lastnightangel44/CS69
 | [FR6](https://github.com/lastnightangel44/CS690-FinalProject/issues/6) | The system shall notify users when a vaccination due date is approaching or overdue. | HIGH | Core feature that directly affects business requirement. |
 | [FR7](https://github.com/lastnightangel44/CS690-FinalProject/issues/7) | The system shall allow users to create pet supplies, including item name and estimated usage duration. | MEDIUM| Feature that supports convenience  and planning but is not as critical to pet health. |
 | [FR8](https://github.com/lastnightangel44/CS690-FinalProject/issues/8) | The system shall notify users when a supply item is expected to run low or needs restocking. | HIGH | Feature that supports convenience  and planning but is not as critical to pet health. |
-| [FR9](https://github.com/lastnightangel44/CS690-FinalProject/issues/9) | The system shall allow users to create recurring medication schedules for each pet. | HIGH | Core feature that directly affects business requirement. |
+| [FR9](https://github.com/lastnightangel44/CS690-FinalProject/issues/12) | The system shall allow users to create recurring medication schedules for each pet. | HIGH | Core feature that directly affects business requirement. |
 | [FR10](https://github.com/lastnightangel44/CS690-FinalProject/issues/10) | The system shall send reminders to users when it is time to administer the scheduled medication or treatment. | HIGH | Core feature that directly affects business requirement. |
 
 ### Non-Functional Requirements
