@@ -2,7 +2,7 @@
 
 A console-based C# .NET application designed to help pet owners manage the day to day care of their pets, such as appointments, vaccinations and supplies.
 
-Version 2.0 adds full edit and delete support.
+Version 3.0 adds a medication feature.
 
 ## Running the Application 
 1. Clone the Repository:
@@ -37,6 +37,7 @@ After selecting a user, the dashboard is displayed. It gives you a summary of th
 * Upcoming appointments - any scheduled grooming or vet visits in the future
 * Low supplies - supply items with 3 or fewer days remaing
 * Vaccinations Due - vaccinations whos due date has passed or is today
+* Active Medications — current medications showing dosage, frequency, and exactly when the next dose is due
 
 ## Main Menu
 | Option  | Description  |
@@ -45,6 +46,7 @@ After selecting a user, the dashboard is displayed. It gives you a summary of th
 | Manage Appointments  | Schedule, view, edit, or delete appointments  |
 | Manage Supplies  | Add, view, edit, or delete supply items  |
 | Manage Vaccinations  | Record, view, edit, or delete vaccinations  |
+| Manage Medications| Record, view, edit, or delete medications and treatments  |
 | Manage Users  | View, rename, or delete user profiles  |
 | Exit  | Exit the application  |
 
@@ -161,8 +163,42 @@ Enter 4 to edit a vaccination, then select the vaccination you wish to edit from
 ### Deleting a Vaccination
 Enter 5, the select the vaccination you wish to delete from the numbered list.
 
+## Managing Medications & Treatments
+From the Main Menu, enter 5.
+| Option  | Description  |
+| -------- | -------- |
+| Add Medication | Record a new medication or treatment for a pet  |
+| View All Medications | List every medication record including completed courses |
+| View All Active Medications  | Show only current medications with their next dose time  |
+| Edit Medication  | Update any field on an existing medication record  |
+| Delete Medication  | Permanently remove a medication record  |
+
+### Adding a Medications 
+Enter 1, select the pet, then enter the following details:
+| Field | Description |
+| -------- | -------- |
+| Name  | The medication or treatment name (e.g., Antibiotics, Flea Treatment)  |
+| Dosage  | The amount prescribed (e.g., 5mg, 1 tablet, 2 pumps)   |
+| Frequency  | How often it is given (e.g., Once daily, Every 8 hours, Weekly)  |
+| Administration Time  | The time of day to give the dose in HH:mm format (e.g., 08:00, 18:30). Press Enter to skip if no specific time is needed.   |
+| End Date  | When the course ends in yyyy-mm-dd format. Press Enter to leave as ongoing.  |
+| Notes  | Any additional instructions (e.g., Give with food). Press Enter to skip.   |
+The start date is recorded automatically as today.
+
+### Viewing All Medications 
+Enter 2 to view all medications. This includes completed ones.
+
+### Viewing Current Medications 
+Enter 3 to view all medications. Shows only active medications with their next dose time.
+
+### Editing a Medications 
+Enter 4 to edit a vaccination, then select the medication you wish to edit from the numbered list, then update each field. Press Enter on any field to keep its current value - only fields you type in will be changed.
+
+### Deleting a Medications 
+Enter 5, the select the medication you wish to delete from the numbered list.
+
 ## Managing Users
-From the Main Menu, enter 4.
+From the Main Menu, enter 6.
 | Option  | Description  |
 | -------- | -------- |
 | List Users  | Show all registered user profiles  |
@@ -182,6 +218,7 @@ The application stores all data in plain text files in the same folder as the ex
 | appointments.txt  | Scheduled Appointments  |
 | supplies.txt | Supply items and durations   |
 | vaccinations.txt  | Vaccination History and due dates   |
+| medications.txt  | Medication and treatment records including administration times   |
 Do not edit these files manually. This may cause the application to behave unexpectedly.
 
 ## Future Features
