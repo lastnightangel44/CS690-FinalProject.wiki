@@ -41,6 +41,6 @@ dotnet run
 ```
 
 ## Run from executable
-1.  Download zip for your specific system from: https://github.com/lastnightangel44/CS690-FinalProject/releases/tag/v2.0.0
+1.  Download zip for your specific system from: https://github.com/lastnightangel44/CS690-FinalProject/releases/tag/v3.0.0
 2.  Extract the zip file
 3.  Run the executable
