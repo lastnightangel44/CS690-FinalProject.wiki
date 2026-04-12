@@ -8,12 +8,13 @@ All data is persisted to local plain-text files using a pipe-delimited format.
 PetCareManagementSystem/
 ├── PetCareManagementSystem.sln
 │
-├── PetCareManagementSystem/
-│   ├── PetCareManagementSystem.csproj
+├── PetCareManagement/
+│   ├── PetCareManagement.csproj
 │   ├── Program.cs
 │   │
 │   ├── Models/
 │   │   ├── Appointment.cs
+│   │   ├── Medication.cs
 │   │   ├── Pet.cs
 │   │   ├── Supply.cs
 │   │   ├── User.cs
@@ -21,16 +22,11 @@ PetCareManagementSystem/
 │   │
 │   ├── Data/
 │   │   ├── FilePaths.cs
-│   │   ├── FileStorageService.cs
-│   │   └── Store/              ← runtime data files live here
-│   │       ├── users.txt
-│   │       ├── pets.txt
-│   │       ├── appointments.txt
-│   │       ├── supplies.txt
-│   │       └── vaccinations.txt
+│   │   └── FileStorageService.cs
 │   │
 │   ├── Services/
 │   │   ├── AppointmentService.cs
+│   │   ├── MedicationService.cs
 │   │   ├── PetService.cs
 │   │   ├── SupplyService.cs
 │   │   ├── UserService.cs
@@ -39,9 +35,16 @@ PetCareManagementSystem/
 │   └── UI/
 │       └── ConsoleMenu.cs
 │
-└── PetCareManagementSystem.Tests/
-    ├── PetCareManagementSystem.Tests.csproj
-    └── PetCareManagementSystem.Tests.cs
+└── PetCareManagement.Tests/
+    ├── PetCareManagement.Tests.csproj
+    ├── TestHelper.cs
+    ├── FileStorageServiceTests.cs
+    ├── AppointmentServiceTests.cs
+    ├── MedicationServiceTests.cs
+    ├── PetServiceTests.cs
+    ├── SupplyServiceTests.cs
+    ├── UserServiceTests.cs
+    └── VaccinationServiceTests.cs
 ```
 
 # Architecture
@@ -103,17 +106,90 @@ Every user action follows the same path:
 | DateGiven  | DateTime — set to DateTime.Now at creation   |
 | NextDueDate  | DateTime  |
 
+## Medication
+| Property | Type & Notes |
+| -------- | -------- |
+| ID  | string — GUID generated at creation  |
+| PetID  | string — foreign key to Pet.Id   |
+| Name  | string — medication or treatment name   |
+| Dosage  | string — e.g., 5mg, 1 tablet   |
+| Frequency  | string — e.g., Once daily, Every 8 hours  |
+| AdministrationTime | TimeSpan? — nullable time of day for the dose (e.g., 08:00). Null if no specific time.  |
+| StartDate| DateTime — set to DateTime.Today at creation  |
+| EndDate| DateTime? — nullable, null means ongoing  |
+| Notes| string — optional additional instructions  |
+| IsActive| bool (computed) — true if EndDate is null or has not passed  |
+| NextDoseDisplay| string (computed) — human-readable string showing when the next dose is due  |
+
 # Services
 ## FileStorageService
 | Method | Description |
 | -------- | -------- |
-| Save(path, data)  | Appends a line to the file, creating it if it doesn't exist.   |
-| Load(path)  | Returns all lines as List<string>. Creates the file if missing   |
-| Overwrite(path, lines)  | Replaces the file's entire content with the provided lines.   |
-| DeleteLine(path, condition)  | Removes all lines matching the predicate and overwrites.   |
-| UpdateLine(path, condition, newLine)  | Replaces the first matching line and overwrites.  |
+| Save | Appends a line to the file, creating it if it doesn't exist.   |
+| Load  | Returns all lines as List<string>. Creates the file if missing   |
+| Overwrite  | Replaces the file's entire content with the provided lines.   |
+| DeleteLine  | Removes all lines matching the predicate and overwrites.   |
+| UpdateLine  | Replaces the first matching line and overwrites.  |
 
-## Storage Format
+## UserService
+| Method | Description |
+| -------- | -------- |
+| CreateUser  | Generates a new GUID, saves a new user record to users.txt.  |
+| GetUsers  | Loads and returns all user records from users.txt.   |
+| UpdateUser  | Finds the record matching updatedUser.Id and overwrites it with the new name.   |
+| DeleteUser  | Removes the user record matching the given Id. Does not cascade-delete associated pets or other records.   |
+
+## PetService
+| Method | Description |
+| -------- | -------- |
+| AddPet  | Saves a new pet record to pets.txt. The Id and UserId must be set on the Pet object before calling.  |
+| GetPetsByUser  | Returns all pet records where UserId matches the given userId.   |
+| UpdatePet  | Finds the record matching updatedPet.Id and overwrites all fields with the new values.   |
+| DeletePet | Removes the pet record matching the given Id. |
+
+## AppointmentService
+| Method | Description |
+| -------- | -------- |
+| AddAppointment  | Saves a new appointment record to appointments.txt.  |
+| GetAppointments  | Returns all appointments for the specified pet.   |
+| GetAllAppointments  | Returns every appointment across all pets. Used by the UI for numbered selection lists.  |
+| UpdateAppointment  | Finds the record matching the original and replaces it with the updated values.   |
+| DeleteAppointment  | Removes the appointment record that exactly matches all four fields of the given appointment. |
+
+## SupplyService
+| Method | Description |
+| -------- | -------- |
+| AddSupply  | Saves a new supply record to supplies.txt. PurchaseDate should be set to DateTime.Now before calling.  |
+| GetSupplies | Loads and returns all supply records.   |
+| UpdateSupply  | Finds the record matching the original and replaces it with the updated values.  |
+| DeleteSupply  | Removes the supply record that exactly matches all three fields of the given supply.   |
+| GetDaysRemaining  | Returns the number of whole days until the supply is depleted. Returns a negative value if already expired. |
+| GetLowSupplies  | Returns all supplies with 3 or fewer days remaining. Threshold is defined by the LowSupplyThresholdDays constant. |
+
+## VaccinationService
+| Method | Description |
+| -------- | -------- |
+| AddVaccination  | Saves a new vaccination record to vaccinations.txt. DateGiven should be set to DateTime.Now before calling.  |
+| GetVaccinations | Returns all vaccination records for the specified pet.   |
+| GetAllVaccinations  | Returns every vaccination across all pets. Used by the UI for numbered selection lists. |
+| UpdateVaccination  | Finds the record matching the original and replaces it with the updated values.  |
+| DeleteVaccination  | Removes the vaccination record that exactly matches all four fields of the given vaccination.   |
+| GetDueVaccination  | Returns all vaccinations where NextDueDate is today or in the past. Used by the dashboard. |
+
+## MedicationService
+| Method | Description |
+| -------- | -------- |
+| AddMedication  | Generates a GUID if Id is not set, then calls Serialize and saves the record to medications.txt.  |
+| GetMedications | Returns all medication records for the specified pet, including inactive ones.   |
+| GetActiveMedications  | Returns only medications where IsActive is true — EndDate is null or has not yet passed. |
+| GetAllMedications  | Returns every medication record across all pets. Used by the UI for numbered selection lists. |
+| UpdateMedication | Finds the record matching the original and replaces it with the updated values.  |
+| DeleteMedication  | Removes the medication record matching the given Id.   |
+| Serialize  | Converts a Medication object to a pipe-delimited string in v4.0 format. Called by AddMedication and UpdateMedication. |
+| ParseMedication  | Converts a pipe-delimited string array to a Medication object. Supports both 8-field (v3.0) and 9-field (v4.0) formats. |
+
+
+# Storage Format
 Each entity uses pipe (|) as a field delimiter. 
 | File | Format |
 | -------- | -------- |
@@ -122,6 +198,7 @@ Each entity uses pipe (|) as a field delimiter.
 | appointments.txt  | PetId|AppointmentType|Date|Location   |
 | supplies.txt  | Name|PurchaseDate|DurationDays   |
 | vaccinations.txt  | PetId|VaccineName|DateGiven|NextDueDate  |
+| medications.txt  | Id|PetId|Name|Dosage|Frequency|StartDate|EndDate|Notes  |
 
 # Setting up a Development Enviroment
 ## Prerequisits
@@ -141,4 +218,10 @@ dotnet run
 # From the solution root
 dotnet test
 ```
+
+# Future Advancements
+* Create a Menu Layer to unencumber the ConsoleMenu.cs
+* Reformat other Models to more closely resemble Medication.cs
+* Integrate Spectre.Console
+
 
